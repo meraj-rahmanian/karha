@@ -6,6 +6,8 @@ export default function Footer() {
     { text: "خدمات", path: "/services" },
     { text: "نمونه کارها", path: "/works" },
     { text: "درباره ما", path: "/about" },
+    {text: 'وبلاگ', path: "/vlog" }
+
   ];
   const services = [
     "طراحی وب‌سایت",

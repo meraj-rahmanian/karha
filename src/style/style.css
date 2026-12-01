@@ -1,3 +1,80 @@
+/* =================
+   | fonts         |
+   ================= */
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/font/Vazirmatn-Thin.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 100;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/font/Vazirmatn-ExtraLight.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 200;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/font/Vazirmatn-Light.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/font/Vazirmatn-Regular.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/font/Vazirmatn-Medium.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/font/Vazirmatn-SemiBold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/font/Vazirmatn-Bold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/font/Vazirmatn-ExtraBold.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 800;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/font/Vazirmatn-Black.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+}
+
+
+
+/* =================
+   | class         |
+   ================= */
+
+body{
+    background-color: #F7F3EC;
+    font-family: "Vazirmatn", sans-serif;
+}
 .main-btn{
     font-size: 14px;
     font-weight: 600;
@@ -91,4 +168,10 @@
     .filter_style{
         transition: none;
     }
+}
+.sel{
+    color: #8F271E;
+    font-size: large;
+    font-weight: 800;
+    border-right: #8F271E 6px solid;
 }

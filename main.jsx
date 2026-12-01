@@ -7,6 +7,7 @@ import Service from "./src/page/Service.jsx";
 import Works from "./src/page/Works.jsx";
 import About from "./src/page/About.jsx";
 import Contact from "./src/page/Contact.jsx";
+import Blog from "./src/page/Blog.jsx";
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
           <Route path="/services" element={<Service />}/>
           <Route path="/works" element={<Works />}/>
           <Route path="/about" element={<About />}/>
+          <Route path="/blog" element={<Blog />}/>
           <Route path="/contact" element={<Contact />}/>
         </Routes>
      <Footer />

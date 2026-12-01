@@ -7,6 +7,7 @@ export default function Header() {
     { text: "خدمات", path: "/services" },
     { text: "نمونه کارها", path: "/works" },
     { text: "در باره ما", path: "/about" },
+    {text: 'ولاگ', path: "/blog" },
     { text: "تماس", path: "/contact" },
   ];
   const [isOpen, setIsopen] = useState(false);
